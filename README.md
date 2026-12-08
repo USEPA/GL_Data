@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # GL_Data
 This is a repository for Great Lakes water quality data corresponding to the GLharmonizeR prototype R package. *NOTE: The current name for this repo on GitHub is 'LM_Chla'. It will be renamed to GLharmonizeR.*
 
